@@ -2,15 +2,7 @@
 
 > **Automated Linux Authentication Log Investigation & Threat Analysis Tool**
 
-<p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Version](https://img.shields.io/badge/Version-v1.0-success)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey)
-![License](https://img.shields.io/badge/License-MIT-green)
-
-</p>
 
 A Python-based **Digital Forensics & Incident Response (DFIR)** tool that automates Linux SSH authentication log analysis, detects suspicious activities, extracts Indicators of Compromise (IOCs), prioritizes threats, and generates professional investigation reports in multiple formats.
 
